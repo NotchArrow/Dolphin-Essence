@@ -1,16 +1,11 @@
-![Banner](https://cdn.modrinth.com/data/cached_images/2fdc41cf6e08beae89fa544cff01079106e9efd9.png)
+![Banner](https://cdn.modrinth.com/data/cached_images/7c53f672046326b299b697f1a30e90852b64c137.png)
 
-# Dependencies
-### 📜 [Fabric API](https://modrinth.com/mod/fabric-api)
-# About
-Gives you Dolphin's Grace automatically whenever you have Conduit Power.
+![About](https://cdn.modrinth.com/data/cached_images/9d4b052b95ade58ce9e81ba1667ba0692d416b1e.png)
 
-Vanilla Conduit Power provides NightVision, Water Breathing, and a small Haste bonus. This mod extends the functionality and gives you a swimming speed boost through the Dolphin's Grace effect.
+Automatically gives you Dolphin's Grace I whenever you have Conduit Power.
 
-This mod can be installed into the client and used on singleplayer or serverside without the players needing to install it.
+The vanilla Conduit Power effect provides Night Vision, Water Breathing, and a small Haste bonus. This mod extends the functionality and gives you a swimming speed boost through the Dolphin's Grace effect.
 
----
+![Contact](https://cdn.modrinth.com/data/cached_images/ecb8a8ad4cdf26d61ec73e6ffbfed4816d2c5b42.png)
 
-This mod is super lightweight! Written in under 25 lines of code!
-
-# [Discord](https://discord.gg/ZCaGkZeb4C)
+This mod has a really simple premise and codebase. Please post bugs, feedback, version requests, or suggestions in my [Discord](https://discord.gg/ZCaGkZeb4C).
